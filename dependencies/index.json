@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "repo": "nominal-io/labview-client",
-  "sha": "37f38e3f2ab109120a6a91174d0e0aba2a356f18",
+  "sha": "17027c8bd61e521bc4d9578568f081fb5ea98986",
   "revisions": [
+    {
+      "sha": "17027c8bd61e521bc4d9578568f081fb5ea98986",
+      "short": "17027c8",
+      "message": "chore(deps): bump nominal-sphinx-theme to eb140cb (#98)",
+      "author": "nombotv2[bot]",
+      "date": "2026-12-02T22:15:08Z",
+      "project": false,
+      "dep_only": false
+    },
     {
       "sha": "37f38e3f2ab109120a6a91174d0e0aba2a356f18",
       "short": "37f38e3",
@@ -891,15 +900,6 @@
       "message": "working on workflow examples",
       "author": "Tom McQuillan",
       "date": "2026-02-16T16:30:02Z",
-      "project": true,
-      "dep_only": false
-    },
-    {
-      "sha": "931a2b20733c7944500fa394ef32ce1584e3138e",
-      "short": "931a2b2",
-      "message": "added Channel support to Write Logs",
-      "author": "Tom McQuillan",
-      "date": "2026-02-10T00:11:10Z",
       "project": true,
       "dep_only": false
     }
