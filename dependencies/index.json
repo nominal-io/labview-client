@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "repo": "nominal-io/labview-client",
-  "sha": "17027c8bd61e521bc4d9578568f081fb5ea98986",
+  "sha": "8f6d165ef0ccd36058f9126d8175c219cb246a65",
   "revisions": [
+    {
+      "sha": "8f6d165ef0ccd36058f9126d8175c219cb246a65",
+      "short": "8f6d165",
+      "message": "chore(deps): bump nominal-sphinx-theme to badecfd (#99)",
+      "author": "nombotv2[bot]",
+      "date": "2026-12-18T01:28:09Z",
+      "project": false,
+      "dep_only": false
+    },
     {
       "sha": "17027c8bd61e521bc4d9578568f081fb5ea98986",
       "short": "17027c8",
@@ -891,15 +900,6 @@
       "message": "improved Asset Creation and create run works (not stop run yet_",
       "author": "Tom",
       "date": "2026-02-16T17:17:03Z",
-      "project": true,
-      "dep_only": false
-    },
-    {
-      "sha": "2869e7931a70f8d29c817d7ae7e77a54613f2082",
-      "short": "2869e79",
-      "message": "working on workflow examples",
-      "author": "Tom McQuillan",
-      "date": "2026-02-16T16:30:02Z",
       "project": true,
       "dep_only": false
     }
